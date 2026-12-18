@@ -33,6 +33,7 @@ const modalContents = {
             desc: "A website where you scribble on the foil to reveal hidden messages, super cool project...",
             tag: "stardance, react.js",
             url: "www.scriblinlife.somebodyouknow.com",
+            story: "https://stardance.hackclub.com/projects/45880",
             img: "images/scriblin.png",
           },
           {
@@ -41,7 +42,7 @@ const modalContents = {
             tag: "jame gam, godot, asesprite",
             url: "https://somebodyouknow.itch.io/diaper-baby",
             story: "https://somebodyouknow.notion.site/jame-gam",
-            img: "images/scriblin.png",
+            img: "images/diaper-baby.png",
           },
         ],
       },
@@ -59,8 +60,8 @@ const modalContents = {
             tag: "could have been something",
           },
           {
-            name: "Hack Club",
-            desc: "Hack Clubber · 2026",
+            name: "Haven Mirpurkhas POC",
+            desc: "Led and ran a global sattelite event and the first ever hackathon/game jam in Mirpurkhas",
             tag: "not a job, m just a participant",
           },
         ],
