@@ -100,9 +100,7 @@ const modalContents = {
         title: "Bio",
         items: [
           {
-            name: "somebodyouknow",
-            desc: "i am somebodyouknow, a programmer, creator, pixel artist, graphic designer and my name is Sakhi.",
-            tag: "bio",
+            desc: "I am Sakhi Akram, I started programming and coding nearly 9 years ago. I ",
           },
         ],
       },
@@ -136,7 +134,7 @@ function renderContent(section) {
                     <a href="${item.url}" target="_blank" class="modal-card-link"> + view project</a>
                     <a href="${item.story}" target="_blank" class="modal-card-link"> + view story</a>
                     </div>
-               
+
                     `;
                 } else {
                   return `
@@ -147,7 +145,7 @@ function renderContent(section) {
                     </div>
                     <p class="modal-card-desc">${item.desc}</p>
                     </div>
-            
+
                     `;
                 }
               })

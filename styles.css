@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Coming+Soon&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap');
 
 :root {
   --avatar-size: clamp(140px, 25vw, 200px);
@@ -46,7 +47,7 @@ html, body {
 }
 
 h1 {
-  font-family: "Coming Soon", cursive;
+  font-family: "Mountains of Christmas", cursive;
   font-size: clamp(2rem, 4vw, 8rem);
   margin: 0;
   line-height: 1;
@@ -626,7 +627,7 @@ h1 {
 
   }
 
-    [tooltip]::before, 
+    [tooltip]::before,
     [tooltip]::after {
         display: none !important;
     }
@@ -636,7 +637,7 @@ h1 {
 
 /* stars */
 
-.stars, 
+.stars,
 .stars2,
 .stars3 {
   position: fixed;
@@ -649,7 +650,7 @@ h1 {
   width: 1px;
   height: 1px;
   background: transparent;
-  box-shadow: 
+  box-shadow:
         25px 80px #cfe8ff,
         120px 220px #cfe8ff,
         180px 40px #cfe8ff,
