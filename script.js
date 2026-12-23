@@ -52,7 +52,7 @@ const modalContents = {
     label: "Experience",
     sections: [
       {
-        title: "eh, somewhat experience",
+        title: "ehm, hold and behold",
         items: [
           {
             name: "Nova Vibe Solutions",
@@ -62,32 +62,7 @@ const modalContents = {
           {
             name: "Haven Mirpurkhas POC",
             desc: "Led and ran a global sattelite event and the first ever hackathon/game jam in Mirpurkhas",
-            tag: "not a job, m just a participant",
-          },
-        ],
-      },
-    ],
-  },
-  notes: {
-    label: "Notes",
-    sections: [
-      {
-        title: "Recent",
-        items: [
-          {
-            name: "you know what",
-            desc: "idk... what to write here so whatever",
-            tag: "my bio",
-          },
-          {
-            name: "thanks to everyone",
-            desc: "thanks to everyone who have made me who i am, i have changed so much across the years. This has been the greatest year of my life!! - 2026",
-            tag: "something",
-          },
-            {
-            name: "powerful method",
-            desc: "reflections on life",
-            tag: "reflect",
+            tag: "Volunteer Role",
           },
         ],
       },
@@ -100,7 +75,7 @@ const modalContents = {
         title: "Bio",
         items: [
           {
-            desc: "I am Sakhi Akram, I started programming and coding nearly 9 years ago. I ",
+            desc: "I am Sakhi Akram, I started programming and coding nearly 9 years ago. My biggest acheivements yet are running the first hackathon in my city Mirpurkhas.",
           },
         ],
       },

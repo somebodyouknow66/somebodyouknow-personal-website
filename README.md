@@ -228,4 +228,5 @@ From somebodyouknow!
 - https://github.com/yobert/catify
 - https://www.youtube.com/watch?v=r6tH55syq0o 
 
-
+## Special Credits 
+- For the absolutely amazing fireworks:- [MillerTime Fireworks](https://codepen.io/judag/pen/XmXMOL)
