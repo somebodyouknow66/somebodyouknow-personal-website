@@ -64,6 +64,11 @@ const modalContents = {
             desc: "Led and ran a global sattelite event and the first ever hackathon/game jam in Mirpurkhas",
             tag: "Volunteer Role",
           },
+          {
+            name: "Teacher/Mentor",
+            desc: "I designed a course and now am teaching it to a bunch of teenagers",
+            tag: "Volunteer Role",
+          },
         ],
       },
     ],
