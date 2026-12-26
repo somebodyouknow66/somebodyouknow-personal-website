@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Coming+Soon&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Festive&display=swap');
 
 :root {
   --avatar-size: clamp(140px, 25vw, 200px);
@@ -37,11 +38,11 @@ html, body {
   background: transparent;
   background-size: 40px 40px;
   background-position: -19px -19px;
-  color: whitesmoke;
+  color: navajowhite
 }
 
 h1 {
-  font-family: "Mountains of Christmas", cursive;
+  font-family: "Festive", cursive;
   font-size: clamp(2rem, 4vw, 8rem);
   margin: 0;
   line-height: 1;

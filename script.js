@@ -75,7 +75,8 @@ const modalContents = {
         title: "Bio",
         items: [
           {
-            desc: "I am Sakhi Akram, I started programming and coding nearly 9 years ago. My biggest acheivements yet are running the first hackathon in my city Mirpurkhas.",
+            name: "idk what to write here.. so whatever",
+            desc: "ooo, I am Sakhi Akram. A 17 year old software programmer ;p. I believe that I am super creative, I also have been coding for 9 years now :o. I build whatever I imagine, that is what I love about software the most. YOU CAN BUILD ANYTHING YOU LIKE/IMAGINE. At other times, I teach an extensive computer course to ppl the same age as me. Okie, the rest I am adding just as words. Music fan, Creative lazy person, Future Founder and a chill guy ;p.",
           },
         ],
       },
